@@ -89,7 +89,7 @@ python experiments/plot_paper.py   # writes results/VICE_all.png
 python -m pytest tests
 ```
 
-`run_paper.py` writes one `results/<problem>_<method>.npz` per run (the TSS curve and the solution iterations) and a `results/summary.json`.
+`run_paper.py` writes one `results/<problem>_<method>.npz` per run (the TSS curve and the solution iterations) and a `results/summary.json`. The repository already includes these files and the figure for all 15 runs, so `plot_paper.py` works without rerunning anything.
 
 Expected iterations at which the first and second solution types are found (seed 3):
 

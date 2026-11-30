@@ -1,0 +1,640 @@
+[
+  {
+    "problem": "abcdxy_3x2",
+    "method": "vice",
+    "iterations": 1500,
+    "final_tss": 30.0,
+    "max_tss": 30,
+    "solutions_found_at": [
+      58,
+      103
+    ],
+    "top_compositions": [
+      [
+        [
+          10,
+          "cd,bc,ab"
+        ],
+        [
+          10,
+          "cd,ab,bc"
+        ]
+      ],
+      [
+        [
+          10,
+          "cd,bc,ab"
+        ],
+        [
+          10,
+          "cd,ab,bc"
+        ]
+      ],
+      [
+        [
+          10,
+          "dc,cb,ba"
+        ],
+        [
+          10,
+          "dc,ba,cb"
+        ]
+      ]
+    ],
+    "seconds": 0.2
+  },
+  {
+    "problem": "abcdxy_3x2",
+    "method": "asce",
+    "iterations": 1500,
+    "final_tss": 25.5,
+    "max_tss": 30,
+    "solutions_found_at": [],
+    "top_compositions": [
+      [
+        [
+          9,
+          "ab,yx,cd"
+        ],
+        [
+          8,
+          "yx,cd,ba"
+        ]
+      ],
+      [
+        [
+          8,
+          "yx,dc,ab"
+        ],
+        [
+          8,
+          "dc,ba,yy"
+        ]
+      ],
+      [
+        [
+          9,
+          "yx,ab,cd"
+        ],
+        [
+          9,
+          "cd,xy,ab"
+        ]
+      ]
+    ],
+    "seconds": 0.3
+  },
+  {
+    "problem": "abcdxy_3x2",
+    "method": "ga_random",
+    "iterations": 1500,
+    "final_tss": 25.5,
+    "max_tss": 30,
+    "solutions_found_at": [
+      1363
+    ],
+    "top_compositions": [
+      [
+        [
+          8,
+          "xa,dc,ba"
+        ],
+        [
+          8,
+          "dy,ab,bc"
+        ]
+      ],
+      [
+        [
+          8,
+          "yx,cb,ba"
+        ],
+        [
+          8,
+          "xd,cb,ba"
+        ]
+      ],
+      [
+        [
+          10,
+          "cb,dc,ba"
+        ],
+        [
+          9,
+          "ab,xy,cd"
+        ]
+      ]
+    ],
+    "seconds": 0.2
+  },
+  {
+    "problem": "abcdpqxy_3x2",
+    "method": "vice",
+    "iterations": 10000,
+    "final_tss": 30.0,
+    "max_tss": 30,
+    "solutions_found_at": [
+      410,
+      1660
+    ],
+    "top_compositions": [
+      [
+        [
+          10,
+          "dc,cb,ba"
+        ],
+        [
+          10,
+          "cd,bc,ab"
+        ]
+      ],
+      [
+        [
+          10,
+          "dc,cb,ba"
+        ],
+        [
+          10,
+          "dc,ba,cb"
+        ]
+      ],
+      [
+        [
+          10,
+          "dc,cb,ba"
+        ],
+        [
+          10,
+          "cd,bc,ab"
+        ]
+      ]
+    ],
+    "seconds": 0.7
+  },
+  {
+    "problem": "abcdpqxy_3x2",
+    "method": "asce",
+    "iterations": 10000,
+    "final_tss": 26.5,
+    "max_tss": 30,
+    "solutions_found_at": [],
+    "top_compositions": [
+      [
+        [
+          9,
+          "cd,yp,ab"
+        ],
+        [
+          8,
+          "yd,cd,ab"
+        ]
+      ],
+      [
+        [
+          9,
+          "xq,cd,ab"
+        ],
+        [
+          9,
+          "py,ab,cd"
+        ]
+      ],
+      [
+        [
+          9,
+          "qx,cd,ab"
+        ],
+        [
+          9,
+          "cd,ab,px"
+        ]
+      ]
+    ],
+    "seconds": 1.1
+  },
+  {
+    "problem": "abcdpqxy_3x2",
+    "method": "ga_random",
+    "iterations": 10000,
+    "final_tss": 27.5,
+    "max_tss": 30,
+    "solutions_found_at": [
+      8293
+    ],
+    "top_compositions": [
+      [
+        [
+          9,
+          "qp,ba,dc"
+        ],
+        [
+          9,
+          "qp,ab,cd"
+        ]
+      ],
+      [
+        [
+          10,
+          "ba,dc,cb"
+        ],
+        [
+          9,
+          "qy,ab,cd"
+        ]
+      ],
+      [
+        [
+          9,
+          "qp,ba,dc"
+        ],
+        [
+          9,
+          "qp,ab,cd"
+        ]
+      ]
+    ],
+    "seconds": 0.4
+  },
+  {
+    "problem": "abcde_3x3",
+    "method": "vice",
+    "iterations": 15000,
+    "final_tss": 30.0,
+    "max_tss": 30,
+    "solutions_found_at": [
+      679,
+      752
+    ],
+    "top_compositions": [
+      [
+        [
+          10,
+          "cde,abc,bcd"
+        ],
+        [
+          10,
+          "abc,cde,bcd"
+        ]
+      ],
+      [
+        [
+          10,
+          "edc,dcb,cba"
+        ],
+        [
+          10,
+          "cba,dcb,edc"
+        ]
+      ],
+      [
+        [
+          10,
+          "edc,dcb,cba"
+        ],
+        [
+          10,
+          "edc,cba,dcb"
+        ]
+      ]
+    ],
+    "seconds": 1.1
+  },
+  {
+    "problem": "abcde_3x3",
+    "method": "asce",
+    "iterations": 15000,
+    "final_tss": 28.0,
+    "max_tss": 30,
+    "solutions_found_at": [
+      6416
+    ],
+    "top_compositions": [
+      [
+        [
+          10,
+          "cde,bcd,abc"
+        ],
+        [
+          9,
+          "cde,edc,cba"
+        ]
+      ],
+      [
+        [
+          10,
+          "cde,bcd,abc"
+        ],
+        [
+          10,
+          "abc,cde,bcd"
+        ]
+      ],
+      [
+        [
+          9,
+          "abc,cde,edc"
+        ],
+        [
+          8,
+          "edd,abc,cde"
+        ]
+      ]
+    ],
+    "seconds": 2.5
+  },
+  {
+    "problem": "abcde_3x3",
+    "method": "ga_random",
+    "iterations": 15000,
+    "final_tss": 26.0,
+    "max_tss": 30,
+    "solutions_found_at": [
+      10265
+    ],
+    "top_compositions": [
+      [
+        [
+          10,
+          "bcd,cde,abc"
+        ],
+        [
+          9,
+          "cde,edc,cba"
+        ]
+      ],
+      [
+        [
+          8,
+          "edb,cde,abc"
+        ],
+        [
+          8,
+          "ead,bcd,cde"
+        ]
+      ],
+      [
+        [
+          9,
+          "cde,abc,cba"
+        ],
+        [
+          8,
+          "edc,cba,cdb"
+        ]
+      ]
+    ],
+    "seconds": 0.5
+  },
+  {
+    "problem": "abcdexy_3x3",
+    "method": "vice",
+    "iterations": 50000,
+    "final_tss": 30.0,
+    "max_tss": 30,
+    "solutions_found_at": [
+      3749,
+      20520
+    ],
+    "top_compositions": [
+      [
+        [
+          10,
+          "xey,abc,cde"
+        ],
+        [
+          10,
+          "xey,abc,bcd"
+        ]
+      ],
+      [
+        [
+          10,
+          "yex,abc,bcd"
+        ],
+        [
+          10,
+          "edc,dcb,cba"
+        ]
+      ],
+      [
+        [
+          10,
+          "yxd,cba,edc"
+        ],
+        [
+          10,
+          "yxa,cba,edc"
+        ]
+      ]
+    ],
+    "seconds": 5.4
+  },
+  {
+    "problem": "abcdexy_3x3",
+    "method": "asce",
+    "iterations": 50000,
+    "final_tss": 25.5,
+    "max_tss": 30,
+    "solutions_found_at": [],
+    "top_compositions": [
+      [
+        [
+          9,
+          "cde,acx,bcd"
+        ],
+        [
+          9,
+          "bcd,xxy,cde"
+        ]
+      ],
+      [
+        [
+          9,
+          "abc,dxe,cde"
+        ],
+        [
+          8,
+          "yyx,dee,abc"
+        ]
+      ],
+      [
+        [
+          8,
+          "yye,yax,dcb"
+        ],
+        [
+          8,
+          "yxx,cba,eyd"
+        ]
+      ]
+    ],
+    "seconds": 17.3
+  },
+  {
+    "problem": "abcdexy_3x3",
+    "method": "ga_random",
+    "iterations": 50000,
+    "final_tss": 27.0,
+    "max_tss": 30,
+    "solutions_found_at": [],
+    "top_compositions": [
+      [
+        [
+          9,
+          "xxc,cde,abc"
+        ],
+        [
+          9,
+          "xey,dcb,abc"
+        ]
+      ],
+      [
+        [
+          9,
+          "dxb,edc,cba"
+        ],
+        [
+          9,
+          "abc,eye,cde"
+        ]
+      ],
+      [
+        [
+          9,
+          "ycy,edc,cba"
+        ],
+        [
+          9,
+          "yae,bcd,abc"
+        ]
+      ]
+    ],
+    "seconds": 1.7
+  },
+  {
+    "problem": "abcdef_4x3",
+    "method": "vice",
+    "iterations": 500000,
+    "final_tss": 52.0,
+    "max_tss": 54,
+    "solutions_found_at": [
+      49370,
+      49744
+    ],
+    "top_compositions": [
+      [
+        [
+          18,
+          "def,cde,bcd,abc"
+        ],
+        [
+          16,
+          "def,dcb,cde,cba"
+        ]
+      ],
+      [
+        [
+          18,
+          "dcb,cba,fed,edc"
+        ],
+        [
+          16,
+          "def,edc,dcb,cba"
+        ]
+      ],
+      [
+        [
+          18,
+          "fed,dcb,cba,edc"
+        ],
+        [
+          18,
+          "edc,dcb,fed,cba"
+        ]
+      ]
+    ],
+    "seconds": 57.6
+  },
+  {
+    "problem": "abcdef_4x3",
+    "method": "asce",
+    "iterations": 500000,
+    "final_tss": 43.0,
+    "max_tss": 54,
+    "solutions_found_at": [],
+    "top_compositions": [
+      [
+        [
+          14,
+          "fff,abc,cde,bcd"
+        ],
+        [
+          14,
+          "def,cde,adf,bcd"
+        ]
+      ],
+      [
+        [
+          14,
+          "def,bdf,abc,bcd"
+        ],
+        [
+          14,
+          "def,ade,cde,bcd"
+        ]
+      ],
+      [
+        [
+          16,
+          "edc,abc,def,dcb"
+        ],
+        [
+          14,
+          "def,dea,cde,bcd"
+        ]
+      ]
+    ],
+    "seconds": 155.7
+  },
+  {
+    "problem": "abcdef_4x3",
+    "method": "ga_random",
+    "iterations": 500000,
+    "final_tss": 42.0,
+    "max_tss": 54,
+    "solutions_found_at": [],
+    "top_compositions": [
+      [
+        [
+          14,
+          "edc,cba,bff,dcb"
+        ],
+        [
+          14,
+          "def,eec,abc,bcd"
+        ]
+      ],
+      [
+        [
+          14,
+          "edf,def,bcd,abc"
+        ],
+        [
+          14,
+          "def,abc,cfe,bcd"
+        ]
+      ],
+      [
+        [
+          14,
+          "fed,cfe,cba,dcb"
+        ],
+        [
+          14,
+          "def,bcd,eca,cde"
+        ]
+      ]
+    ],
+    "seconds": 24.9
+  }
+]
