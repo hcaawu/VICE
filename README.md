@@ -8,7 +8,7 @@ Reference implementation of **Vote-Informed Co-Evolution (VICE)**, the evolution
 
 The repository contains the algorithm, the two baselines it is compared against (ASCE and GA Random), the multi-attribute benchmark problems, and scripts that reproduce the VICE experiments in the paper (Figure "VICE_all"). With the default seed, the code reproduces the published curves exactly. The tests check this.
 
-This repository covers the VICE experiments only. The disaster-relief environment and the IDEAL (multi-agent reinforcement learning) experiments are not included.
+This repository covers the VICE experiments only. The disaster-relief environment and the IDEAL (multi-agent reinforcement learning) experiments are in [hcaawu/IDEAL](https://github.com/hcaawu/IDEAL).
 
 ## How VICE works
 
