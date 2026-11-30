@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vice"
+version = "1.0.0"
+description = "Vote-Informed Co-Evolution (VICE) for multi-agent team composition design"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Haochen Wu" }]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+experiments = ["numpy>=1.20", "matplotlib>=3.4", "seaborn>=0.11"]
+test = ["numpy>=1.20", "pytest>=7"]
+
+[tool.setuptools]
+packages = ["vice"]
