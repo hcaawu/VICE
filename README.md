@@ -18,7 +18,7 @@ VICE co-evolves three teams. Each team is a population of agents, where an agent
 2. **Migration.** The best agent of each of the other two teams gets −1 vote in its own team. If an equal agent is already in the best team, that agent gets +1 vote there. Otherwise the two migrants become parents, and their offspring joins the best team.
 3. **Natural selection.** Every other slot is refilled. With probability `p_mutation` the slot gets a uniformly random agent. Otherwise two parents are drawn from the team's vote memory, with probability proportional to votes, and crossed over.
 
-**Crossover and mutation.** A child is built gene by gene. Each gene comes from parent 1 with probability `p_crossover`, from parent 2 with probability `p_crossover`, and otherwise is a uniformly random capability level (probability `1 − 2·p_crossover`). Genes are always drawn from the problem's capability levels, so every child is a valid agent and no clipping is needed. Teams hold distinct agents: a duplicate child is discarded and the slot is refilled.
+**Crossover and mutation** (`CrossoverMutation(M, p_c)`, Algorithm 1 and Eq. 3 in the paper; VICE itself is Algorithm 2). A child is built gene by gene. Each gene comes from parent 1 with probability `p_crossover`, from parent 2 with probability `p_crossover`, and otherwise is a uniformly random capability level (probability `1 − 2·p_crossover`). Genes are always drawn from the problem's capability levels, so every child is a valid agent and no clipping is needed. In natural selection, a slot instead gets a uniformly random new agent with probability `p_mutation` (the paper's `p_m`). Teams hold distinct agents: a duplicate is discarded and the slot is drawn again, either a new random agent or a new child.
 
 | Method | Parent selection | `p_crossover` | `p_mutation` |
 |---|---|---|---|
@@ -26,7 +26,7 @@ VICE co-evolves three teams. Each team is a population of agents, where an agent
 | `asce` (Agent-Score Co-Evolution) | Agent Score, from the best team's memory | 0.45 | 0.2 |
 | `ga_random` (no votes) | none: every new agent is random | 0 | 1 |
 
-For the 4-agent problem, the paper's runs also generate two offspring in migration and drop the elite agent with probability 0.2 (`n_offspring=2`, `p_drop_elite=0.2`). `config_for(method, problem)` returns these settings.
+For the 4-agent problem, the migration phase generates two offspring for the best team, and with probability 0.2 the best agent of the best team is not kept (`n_offspring=2`, `p_drop_elite=0.2`), as described in the paper. `config_for(method, problem)` returns these settings.
 
 **Metric.** Each team remembers the top compositions it has seen. The Team Score Sum (TSS) adds up, over the three teams, the mean TS of each team's top K = 2 compositions. TSS reaches its maximum (3 × optimal TS) only when every team holds two optimal compositions. The algorithm also records the iterations at which the first and second optimal solution types appear.
 

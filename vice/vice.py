@@ -2,7 +2,7 @@
 
 VICE co-evolves three teams. Each team is itself a population of agents and
 keeps a vote memory over the agents it has seen. Every iteration has three
-phases (Algorithm 1 in the paper):
+phases (Algorithm 2 in the paper):
 
 1. Evaluation. Score every team (TS) and agent (AS). Every agent in the best
    team gets +1 vote, and the best agent of the best team is kept.
